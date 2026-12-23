@@ -1,22 +1,34 @@
 #!/usr/bin/env python3
-"""Phone at 3% v2 upgrade: flashlight-to-find-the-charger angle.
+"""Phone at 3% v3: digital-access collapse, no charger/ex/flashlight.
 
-Audit vs v1 ("3% left. Final wishes: don't check your ex's profile
-with my dying breath, and tell my charger she was the one. I can see
-the—"): the ex-profile + charger-romance beats are the two most
-obvious angles in a 4,711-submission field, so v1 risks reading as
-template. v2 keeps the dying-cutoff form and the charger romance but
-grounds it in one specific absurd behavior nobody templates: using
-the dying phone's flashlight to hunt for its own charger. The phone
-dies "lighting the way to her" — specific, visual, twist at the end.
-136/140 chars, one line.
+v1 (ex + charger romance) and v2 (flashlight-to-charger) both ranked
+weak (v2 631/3543, paid top 10), so v3 abandons that whole family:
+no charger, no ex, no flashlight, no "see the light", no "tell my...".
+Five fresh variants scored funny/original/instantly-clear (1-5 each):
+1. Medieval peasant (boarding pass/bank codes/concert tickets die
+   with the phone; owner downgraded to a peasant in expensive
+   sneakers) 5/5/5=15 after revision below
+2. Alarm will (bequeaths 6:00/6:05/6:17 alarms, will haunt the snooze
+   button) 4/4/5=13
+3. Autocorrect confession ("ducking" was me, "on my way" from bed was
+   all you) 4/3/5=12
+4. Screenshots will (4,812 screenshots to no one, burn the "receipts"
+   folder, be remembered as normal) 4/4/4=12
+5. Tabs executor (47 open tabs, abandoned cart, password reset twice;
+   good luck, executor) 3/4/5=12
+Winner #1: three concrete things only the phone holds, escalating
+stakes, then an absurd status-collapse twist in the final words.
+Revision: first draft used "car key", but a phone-as-car-key is only
+true for some owners, so clarity scored 4; "concert tickets" is
+universal, instantly pictured, and adds a fun loss next to travel and
+money. One sentence, 134/140 chars.
 """
 import os
 
 TEXT = (
-    "3%. Final request: quit using me as a flashlight to find "
-    "my charger. Tell her I died as I lived, lighting the way to her. "
-    "I can see the\u2014"
+    "At 3%, I'm taking your boarding pass, bank codes, and concert "
+    "tickets with me; enjoy life as a medieval peasant in expensive "
+    "sneakers."
 )
 
 
